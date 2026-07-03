@@ -1,0 +1,8 @@
+{
+  "name": "English Global",
+  "description": "Полнофункциональный прототип образовательного и визового консалтинга для поступления студентов из Казахстана в университеты и языковые школы США.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
